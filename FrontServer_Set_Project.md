@@ -1,7 +1,7 @@
 ## 프로젝트 다운로드 ##
 zip파일을 통한 다운로드
 
-* [다운로드](https://user-images.githubusercontent.com/62825883/79641787-96b95680-81d4-11ea-89e7-4b87d09c12c3.png)
+* [다운로드](![다운로드 방법](https://user-images.githubusercontent.com/62825883/79641787-96b95680-81d4-11ea-89e7-4b87d09c12c3.png))
 
 * 다운받은 zip파일을 원하시는 폴더에 압축을 해제 합니다
 
