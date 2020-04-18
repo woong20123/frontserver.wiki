@@ -1,14 +1,12 @@
 ## 프로젝트 다운로드 ##
 zip파일을 통한 다운로드
 
-* https://bitbucket.org/jinny20123/modernserver/downloads/로 이동해서 다운받기
-
-![소스코드 다운로드.png](https://bitbucket.org/repo/789z4G/images/1121555202-%EC%86%8C%EC%8A%A4%EC%BD%94%EB%93%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C.png)
+* [다운로드](https://user-images.githubusercontent.com/62825883/79641787-96b95680-81d4-11ea-89e7-4b87d09c12c3.png)
 
 * 다운받은 zip파일을 원하시는 폴더에 압축을 해제 합니다
 
 ## 프로젝트 환경설정 ##
-visual studio 2019 설치 필요
+visual studio code 설치 필요
 
 ###라이브러리 압축풀기###
 
