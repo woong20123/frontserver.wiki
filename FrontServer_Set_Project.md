@@ -1,14 +1,20 @@
 ## 프로젝트 다운로드 ##
-zip파일을 통한 다운로드
 
-* [다운로드](![다운로드 방법](https://user-images.githubusercontent.com/62825883/79641787-96b95680-81d4-11ea-89e7-4b87d09c12c3.png))
+![다운로드 방법](https://user-images.githubusercontent.com/62825883/79641787-96b95680-81d4-11ea-89e7-4b87d09c12c3.png)
 
-* 다운받은 zip파일을 원하시는 폴더에 압축을 해제 합니다
+* 위 사진과 같이 zip파일 다운받고 원하시는 폴더에 압축을 해제 합니다
 
 ## 프로젝트 환경설정 ##
-visual studio code 설치 필요
+### 설치 파일 ###
+* go 설치 [링크](https://golang.org/)
 
-###라이브러리 압축풀기###
+* 위에서 zip 파일을 해제한 폴더를 GO_PATH에 추가 해줍니다. 
+![GOPATH](https://user-images.githubusercontent.com/62825883/79641989-da609000-81d5-11ea-9de7-d211a40eec55.png)
+
+
+* visual studio code 설치 필요  [다운로드 링크](https://code.visualstudio.com/)
+
+### go 환경 설정 ###
 
 * 압축을 해제한 폴더 경로의 \Lib\ 폴더로 이동합니다. 
 
